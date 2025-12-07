@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- CSS only -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+  <!-- JavaScript Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style/claro.css">
+
+  <!-- bootstrap icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link rel="icon" type="image/x-icon" href="img/filmReel.png">
+  <title>Agenda LPM</title>
+</head>
+<body>
+    <!-- primeira barra titulo-->
+    <!-- primeira barra titulo-->
+    <nav class="navbar navbar-light bg-warning" id="cabecalho">
+        <div class="container-fluid">
+          <a class="navbar-brand" id="titulo" href="./index.html"> <i class="bi bi-clipboard-x"></i> Xulambs League </a>
+          <form class="d-flex" role="search" >
+            <input class="form-control mx-1 " type="text" id="textoFiltro" placeholder="Nome da equipe" aria-label="Filtrar"  >
+            <button class="btn btn-outline-dark mx-1" type="button" id="botaoFiltro" onclick="filtro()">Carregar</button>
+          </form>
+        </div>
+    </nav>
+
+  <div class="toast-container position-absolute p-3" id="toastPlacement">
+    <div id="toastOk"  class="toast mt-5 bg-warning top-0 " data-bs-delay="2500">
+          <div class="toast-header">
+              Equipes
+          </div>
+          <div class="toast-body">
+              Cadastrado com sucesso!
+          </div>
+    </div>
+    <div id="toastError"  class="toast mt-5 bg-danger text-white top-0 " data-bs-delay="2500">
+      <div class="toast-header">
+          Equipes
+      </div>
+      <div id="toastMessage" class="toast-body">
+          ERRO! Favor verificar os dados e o servidor.
+      </div>
+</div>
+  </div>
+
+    <div class="container-fluid my-2" >
+      <div class="row">
+        <div class="col-9" id="principal">    
+            <form class="form-inline needs-validation p-3" id="fmCad" novalidate>
+              <label class="sr-only" for="descricao">Nome da equipe:</label>
+              <input type="text" class="form-control mb-2 mr-sm-2" id="descricao" placeholder="Nome" required>
+              <div class="invalid-feedback">
+                Por favor, preencha o nome
+              </div>
+              
+              <br/>
+                  <button type="button" class="btn btn-warning mb-2" onclick="validar()" >Cadastrar</button>
+            </form>
+          </div>  
+        <div class="col-3" id="lateral">
+          <aside class="card mx-2 my-1 p-2 col-sm-3 w-100 h-100 text-center" >
+              <div>
+                  <h1> Visualizar Partidas? <h1>
+                  <button type="button" class="mt-5 btn-lg btn btn-warning mb-2" onclick="window.location.href='index.html'">Clique aqui!</button>
+              </div>
+          </aside>    
+        </div>  
+      </div>
+    </div>
+        
+           
+
+
+        
+    </div>
+
+
+    <footer class="container-fluid my-2">
+      <p>
+        Copyright (c) 2025 PUC Minas LPM</p>
+  </footer>
+    <script src="js/variaveisAjax.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/cadastroEquipe.js"></script>
+</body>
+</html>
